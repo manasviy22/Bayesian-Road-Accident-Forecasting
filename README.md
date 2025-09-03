@@ -1,4 +1,4 @@
-# Accident-Analysis
+# Bayesian-Road-Accident-Forecasting
 
 # How a Bayesian Hierarchical Model Makes Our Roads Safer
 
